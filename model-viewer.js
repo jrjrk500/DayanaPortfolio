@@ -255,5 +255,5 @@ deferModelViewer({
     loading: "soveyr-loading",
     solidButton: "soveyr-solid-btn",
     wireframeButton: "soveyr-wireframe-btn",
-    modelPath: "./3d models/soveyr.fbx"
+    modelPath: "./3d models/Soveyr.fbx"
 });
