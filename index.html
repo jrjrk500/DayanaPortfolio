@@ -1,0 +1,912 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DAYANA | 3D Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- LANDING PAGE -->
+
+    <section id="landing" class="landing">
+
+        <header class="landing-top"></header>
+
+
+        <div class="landing-content">
+
+            <button id="enterPortfolio" class="enter-button">
+                ENTER PORTFOLIO
+            </button>
+
+        </div>
+
+
+        <footer class="landing-bottom"></footer>
+
+    </section>
+
+
+    <!-- MAIN PORTFOLIO -->
+
+    <main id="portfolio" class="portfolio hidden">
+
+
+        <!-- PORTFOLIO HEADER -->
+
+        <header class="portfolio-header">
+
+            <div class="logo">
+                ~Dayana~
+            </div>
+
+            <nav class="navigation">
+
+                <button class="nav-button active" data-screen="about">
+                    ABOUT
+                </button>
+
+                <button class="nav-button" data-screen="project-select">
+                    PROJECTS
+                </button>
+
+            </nav>
+
+        </header>
+
+
+        <!-- 01 ABOUT ME -->
+
+        <section id="about" class="screen active-screen">
+
+            <div class="section-content">
+
+                <h1>ABOUT ME.</h1>
+
+                <div class="about-layout">
+
+                    <div class="about-image">
+
+                        <img
+                            src="Background/Artwork1.png"
+                            alt="3D portfolio artwork"
+                        >
+
+                    </div>
+
+
+                    <div class="about-text">
+
+                        <h2>Hello, my name is Dayana.</h2>
+
+                        <p>
+                            I am a 3D artist who's intreated in creating 3D
+                            characters, environments and objects as well as
+                            making few digital drawings as a side hobby.
+                        </p>
+
+                        <p>
+                            I primarily use Blender and procreate to create my
+                            3D models, textures and create small animations.
+                            I personally enjoy experimenting with different styles
+                            and genres through 3D and 2D artworks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT CATEGORY SELECTOR -->
+        <section id="project-select" class="screen project-select-screen">
+            <div class="project-select-inner">
+                <div class="project-choice choice-character">
+                    <button type="button" class="project-choice-button" data-target="projects" data-anchor="character-project">
+                        <span class="choice-ornament">✧</span><span>CHARACTER</span>
+                    </button>
+                </div>
+                <div class="project-choice choice-animation">
+                    <button type="button" class="project-choice-button"
+                        data-target="animation-select">
+
+                        <span class="choice-ornament">✧</span>
+                        <span>ANIMATIONS</span>
+
+                    </button>
+                </div>
+                <div class="project-choice choice-environment">
+                    <button type="button" class="project-choice-button" data-target="project-two" data-anchor="environment-project">
+                        <span class="choice-ornament">✧</span><span>ENVIRONMENTS</span>
+                    </button>
+                </div>
+                <div class="project-choice choice-objects">
+                    <button type="button" class="project-choice-button" data-target="objects-page">
+                        <span class="choice-ornament">✧</span><span>OBJECTS</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANIMATION CATEGORY SELECTOR -->
+
+        <section id="animation-select" class="screen project-select-screen">
+
+            <div class="animation-select-inner">
+
+                <div class="project-choice animation-character">
+                    <button type="button" class="project-choice-button"
+                        data-target="animation-character-page">
+
+                        <span class="choice-ornament">✧</span>
+                        <span>CHARACTER ANIMATION</span>
+
+                    </button>
+                </div>
+
+                <div class="project-choice animation-animal">
+                    <button type="button" class="project-choice-button"
+                        data-target="animation-animal-page">
+
+                        <span class="choice-ornament">✧</span>
+                        <span>ANIMAL ANIMATION</span>
+
+                    </button>
+                </div>
+
+                <div class="project-choice animation-environment">
+                    <button type="button" class="project-choice-button"
+                        data-target="animation-environment-page">
+
+                        <span class="choice-ornament">✧</span>
+                        <span>ENVIRONMENT ANIMATION</span>
+
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CHARACTER ANIMATION PAGE -->
+
+        <section id="animation-character-page" class="screen">
+
+            <div class="section-content">
+
+                <h1>CHARACTER ANIMATION.</h1>
+
+                <div class="model-section">
+
+                    <div class="train-animation">
+
+                        <img
+                            src="Character design/Saxorin animation.gif"
+                            alt="Saxorin character animation"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>CHARACTER ANIMATION DEVELOPMENT</h2>
+                    </div>
+                    <div class="model-section">
+                    <h3>ANIMATION DEVELOPMENT</h3>
+                    <div class="model-gallery">
+                        <img src="Character animation/slide_61_image163.gif" alt="Character animation in Blender">
+                        <img src="Character animation/slide_61-62_image161.gif" alt="Character animation and scene preview in Blender">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>RENDERED ANIMATION</h3>
+                    <div class="train-animation">
+                        <img src="Character animation/slide_62_image164.gif" alt="Rendered character against a sunset sky">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>FINAL VIDEO</h3>
+                    <div class="train-animation">
+                        <video controls playsinline preload="metadata" aria-label="Rendered character animation video">
+                            <source src="Character animation/slide_64_media2.mp4" type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ANIMAL ANIMATION PAGE -->
+
+        <section id="animation-animal-page" class="screen">
+
+            <div class="section-content">
+
+                <h1>ANIMAL ANIMATION.</h1>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>LOW-POLY BIRD ANIMATION</h2>
+                        <p>I created this low-poly bird in Blender to explore animal modelling, rigging and animation. I adapted an existing rig, used weight painting to control how the wings move and studied bird flight to make the final animation feel more natural.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>MODELLING AND RIGGING DEVELOPMENT</h3>
+                    <div class="model-gallery">
+                        <img src="Animal animation/Bird1.webp" alt="Bird development stage 1">
+                        <img src="Animal animation/Bird2.webp" alt="Bird development stage 2">
+                        <img src="Animal animation/Bird3.webp" alt="Bird development stage 3">
+                        <img src="Animal animation/Bird4.webp" alt="Bird development stage 4">
+                        <img src="Animal animation/Bird5.webp" alt="Bird development stage 5">
+                        <img src="Animal animation/Bird6.webp" alt="Bird development stage 6">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>FINAL BIRD ANIMATION</h3>
+                    <div class="train-animation">
+                        <img src="Animal animation/Bird animation.gif" alt="Final low-poly bird flight animation">
+                    </div>
+                </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>CAMEL MODELLING AND ANIMATION</h2>
+                        <p>I explored different camel designs, experimenting with coloured saddle patterns and accessories to develop a distinct visual style.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>CONCEPT DESIGN VARIATIONS</h3>
+                    <div class="model-gallery">
+                        <img src="Animal animation/Camel concept 1.webp" alt="Camel concept variation 1">
+                        <img src="Animal animation/Camel concept 2.webp" alt="Camel concept variation 2">
+                        <img src="Animal animation/Camel concept 3.webp" alt="Camel concept variation 3">
+                        <img src="Animal animation/Camel concept 4.webp" alt="Camel concept variation 4">
+                        <img src="Animal animation/Camel concept 5.webp" alt="Camel concept variation 5">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>3D MODELLING AND RIGGING</h3>
+                    <p>I used a side-view reference to establish the camel&#x27;s proportions, refined the body and facial geometry, then added colour, accessories and a rig to prepare it for animation.</p>
+                    <div class="model-gallery">
+                        <img src="Animal animation/Camel model 1.webp" alt="Camel modelling stage 1">
+                        <img src="Animal animation/Camel model 2.webp" alt="Camel modelling stage 2">
+                        <img src="Animal animation/Camel model 3.webp" alt="Camel modelling stage 3">
+                        <img src="Animal animation/Camel model 4.webp" alt="Camel modelling stage 4">
+                        <img src="Animal animation/Camel model 5.webp" alt="Camel modelling stage 5">
+                        <img src="Animal animation/Camel model 6.webp" alt="Camel modelling stage 6">
+                        <img src="Animal animation/Camel model 7.webp" alt="Camel modelling stage 7">
+                        <img src="Animal animation/Camel model 8.webp" alt="Camel modelling stage 8">
+                    </div>
+                </div>
+                    <div class="model-section">
+                        <h3>FINAL CAMEL ANIMATION</h3>
+                        <div class="train-animation">
+                            <img src="Animal animation/camel animation.gif" alt="Final camel animation" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>BEE ANIMATION</h2>
+                        
+                    </div>
+                    <div class="model-section">
+                        <h3>FINAL ANIMATION</h3>
+                        <div class="train-animation">
+                            <video controls playsinline preload="none" poster="Animal animation/bee animation.jpg" aria-label="Bee animation">
+                                <source src="Animal animation/bee animation.webm" type="video/webm">
+                                <source src="Animal animation/bee animation.mp4" type="video/mp4">
+                                Your browser does not support embedded video playback.
+                            </video>
+                            <p class="video-alternative"><a href="Animal animation/bee animation.mp4" target="_blank" rel="noopener">Open MP4</a> · <a href="Animal animation/bee animation.webm" target="_blank" rel="noopener">Open WebM</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ENVIRONMENT ANIMATION PAGE -->
+
+        <section id="animation-environment-page" class="screen">
+
+            <div class="section-content">
+
+                <h1>ENVIRONMENT ANIMATION.</h1>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>TRAIN ANIMATION</h2>
+                        <p>An animated showcase of my train environment.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>TRAIN ANIMATION</h3>
+                    <div class="train-animation">
+                        <img src="Environments/Train animation.gif" alt="Animated train environment">
+                    </div>
+                </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>CAR ANIMATION</h2>
+                        
+                    </div>
+                    <div class="model-section">
+                        <h3>FINAL CAR ANIMATION</h3>
+                        <div class="train-animation">
+                            <video controls playsinline preload="none" poster="Environments/car animation.jpg" aria-label="Car racing animation">
+                                <source src="Environments/car animation.webm" type="video/webm">
+                                <source src="Environments/car animation.mp4" type="video/mp4">
+                                Your browser does not support embedded video playback.
+                            </video>
+                            <p class="video-alternative"><a href="Environments/car animation.mp4" target="_blank" rel="noopener">Open MP4</a> · <a href="Environments/car animation.webm" target="_blank" rel="noopener">Open WebM</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- 02 PROJECTS -->
+
+        <section id="projects" class="screen">
+
+            <div class="section-content">
+
+                <div class="project-one" id="character-project">
+
+                    <div class="project-heading">
+                        <span>PROJECT 01 / CHARACTER MODELLING</span>
+                        <h2>CURRENT CHARACTER DEVELOPMENT</h2>
+                        <p>
+                            A showcase of my current unfinished character 3D model
+                        </p>
+                    </div>
+
+                    <!-- CHARACTER RENDERS -->
+                    <div class="model-section">
+                        <h3>UNFINISHED CHARACTER MODEL</h3>
+                        <div class="model-gallery">
+                            <img src="Character design/Character 1 front.png" alt="Character front view">
+                            <img src="Character design/character 1 back.png" alt="Character back view">
+                            <img src="Character design/Character 1 side.png" alt="Character side view">
+                            <img src="Character design/character 1 full model.png" alt="Full character model">
+                        </div>
+                    </div>
+
+                    <!-- WIREFRAME -->
+                    <div class="model-section">
+                        <h3>WIREFRAME</h3>
+                        <p>Wireframe of the 3D model to show its topology</p>
+
+                        <div class="model-gallery wireframe-gallery">
+                            <img src="Character design/WF character 1 front.png" alt="Front wireframe">
+                            <img src="Character design/WF character 1 back.png" alt="Back wireframe">
+                            <img src="Character design/WF Character 1 side.png" alt="Side wireframe">
+                        </div>
+                    </div>
+
+                    <!-- PHOTO REFERENCE -->
+                    <div class="model-section reference-section">
+
+                        <h3>PHOTO REFERENCE</h3>
+
+                        <p>
+                            I used a reference image to help guide the modelling process.
+                            It allowed me to understand the character's proportions,
+                            shape and overall appearance when creating the 3D model.
+                        </p>
+
+                        <div class="reference-image">
+
+                            <img
+                                src="Character design/reference.jpg"
+                                alt="Original character photo reference"
+                            >
+
+                            <span>ORIGINAL PHOTO REFERENCE</span>
+
+                        </div>
+
+                        <p class="reference-credit">
+                            Reference image source by : Morimoto
+                        </p>
+
+                    </div>
+
+                    <!-- INTERACTIVE 3D MODEL -->
+                    <div class="model-section">
+                        <h3>INTERACTIVE 3D MODEL</h3>
+                        <p>Drag to rotate the model and scroll to zoom.</p>
+
+                        <div class="model-viewer-controls" aria-label="3D model display mode">
+                            <button type="button" id="model-solid-btn" class="model-mode-btn active" aria-pressed="true">SOLID</button>
+                            <button type="button" id="model-wireframe-btn" class="model-mode-btn" aria-pressed="false">WIREFRAME</button>
+                        </div>
+
+                        <div id="character-viewer">
+                            <div id="model-loading">LOADING 3D MODEL...</div>
+                        </div>
+                    </div>
+
+                    <!-- OLDER CHARACTER MODEL -->
+                     <!-- CHIBI CHARACTER MODEL -->
+
+<div class="model-section">
+
+    <div class="project-heading">
+
+        <span>CHARACTER MODELLING</span>
+
+        <h2>CHIBI CHARACTER MODEL</h2>
+
+        <p>
+            I created this character, for a comission from one of my clients.
+            They asked me to create their original character in a chibi style.
+        </p>
+
+    </div>
+
+    <div class="model-gallery">
+
+        <img src="Character design/Chibihead.png" alt="Chibi head">
+
+        <img src="Character design/Chibiheadhair.png" alt="Chibi hair">
+
+        <img src="Character design/Chibiheadmask.png" alt="Chibi mask">
+
+        <img src="Character design/Chibibody.png" alt="Chibi body">
+
+        <img src="Character design/Chibiwholebody.png" alt="Complete model">
+
+        <img src="Character design/Chibifullbodycoloured.png" alt="Coloured model">
+
+    </div>
+
+    <!-- INTERACTIVE CHIBI 3D MODEL -->
+
+    <div class="model-section chibi-viewer-section">
+
+        <h3>INTERACTIVE CHIBI 3D MODEL</h3>
+
+        <p>Drag to rotate the model and scroll to zoom.</p>
+
+        <div class="model-viewer-controls">
+
+            <button type="button"
+                id="chibi-solid-btn"
+                class="model-mode-btn active"
+                aria-pressed="true">
+
+                SOLID
+
+            </button>
+
+            <button type="button"
+                id="chibi-wireframe-btn"
+                class="model-mode-btn"
+                aria-pressed="false">
+
+                WIREFRAME
+
+            </button>
+
+        </div>
+
+        <div id="chibi-viewer">
+
+            <div id="chibi-loading">
+                LOADING 3D MODEL...
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+                    <div class="model-section">
+
+                        <div class="project-heading">
+
+                            <span>PREVIOUS WORK / CHARACTER MODELLING</span>
+
+                            <h2>PREVIOUS CHARACTER MODEL</h2>
+
+                            <p>
+                                This is an older character model I created before my current
+                                character project. It showcases my previous modelling work
+                                and allows me to look back at my development as a 3D artist.
+                            </p>
+
+                        </div>
+
+                        <!-- CHARACTER IMAGES -->
+
+                        <div class="model-gallery">
+
+                            <img src="Character design/saxorin0.png" alt="Older character model 0">
+
+                            <img src="Character design/saxorin1.png" alt="Older character model 1">
+
+                            <img src="Character design/saxorin2.png" alt="Older character model 2">
+
+                            <img src="Character design/saxorin3.png" alt="Older character model 3">
+
+                            <img src="Character design/saxorin5.png" alt="Older character model 5">
+
+                            <img src="Character design/saxorin6.png" alt="Older character model 6">
+
+                            <img src="Character design/saxorin7.png" alt="Older character model 7">
+
+                            <img src="Character design/saxorin8.png" alt="Older character model 8">
+
+                            <img src="Character design/saxorin9.png" alt="Older character model 9">
+
+                            <img src="Character design/saxorin10.png" alt="Older character model 10">
+
+                        </div>
+
+                        <!-- CHARACTER ANIMATION -->
+
+                        <div class="model-section">
+
+                            <h3 id="character-animation">CHARACTER ANIMATION</h3>
+
+                            <div class="train-animation">
+
+                                <img
+                                    src="Character design/Saxorin animation.gif"
+                                    alt="Older character animation"
+                                >
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>SOVEYR CHARACTER MODEL</h2>
+                        <p>A stylised character model, from visual references and wireframe development through texturing and the final render.</p>
+                    </div>
+                    <div class="model-section">
+                        <h3>VISUAL REFERENCES</h3>
+                        <div class="model-gallery">
+                            <img src="Character design/Soveyr reference clothing.jpg" alt="Soveyr clothing reference" loading="lazy">
+                            <img src="Character design/soveyr reference hair and butterfly.jpg" alt="Soveyr hair and butterfly reference" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="model-section">
+                        <h3>MODELLING DEVELOPMENT</h3>
+                        <div class="model-gallery">
+                            <img src="Character design/soveyr1.png" alt="Soveyr modelling stage 1" loading="lazy">
+                            <img src="Character design/soveyr2.png" alt="Soveyr modelling stage 2" loading="lazy">
+                            <img src="Character design/soveyr3.png" alt="Soveyr modelling stage 3" loading="lazy">
+                            <img src="Character design/soveyr4.png" alt="Soveyr modelling stage 4" loading="lazy">
+                            <img src="Character design/Soveyr5.png" alt="Soveyr modelling stage 5" loading="lazy">
+                            <img src="Character design/soveyr6.png" alt="Soveyr modelling stage 6" loading="lazy">
+                            <img src="Character design/soveyr7.png" alt="Soveyr modelling stage 7" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="model-section">
+                        <h3>TEXTURE MAP</h3>
+                        <div class="model-gallery full-render-gallery">
+                            <img src="Character design/Soveyr texture.png" alt="Soveyr texture map" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="model-section">
+                        <h3>FINAL RENDER</h3>
+                        <div class="model-gallery full-render-gallery">
+                            <img src="Character design/Soveyrf final render.png" alt="Final Soveyr character render" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- 03 PROJECT TWO -->
+
+        <section id="project-two" class="screen">
+
+            <div class="section-content">
+
+                <div class="project-one" id="environment-project">
+
+                    <div class="project-heading">
+                        <span>PROJECT 02 / TRAIN MODELLING</span>
+                        <h2>TRAIN PROJECT</h2>
+                        <p>
+                            A collection of my train modelling, texturing and animation work.
+                        </p>
+                    </div>
+
+                    <!-- TRAIN IMAGES -->
+
+                    <div class="model-section">
+
+                        <h3>TRAIN MODELLING</h3>
+
+                        <div class="model-gallery">
+
+                            <img src="Environments/Train1.png" alt="Train model image 1">
+
+                            <img src="Environments/Train2.png" alt="Train model image 2">
+
+                            <img src="Environments/Train3.png" alt="Train model image 3">
+
+                            <img src="Environments/Train 4.png" alt="Train model image 4">
+
+                            <img src="Environments/Train5.png" alt="Train model image 5">
+
+                        </div>
+
+                    </div>
+
+                    <!-- TEXTURES AND PROJECT EXPLANATION -->
+
+                    <div class="model-section">
+
+                        <h3>TEXTURES & PROJECT PURPOSE</h3>
+
+                        <div class="textures-layout">
+
+                            <div class="model-gallery">
+
+                                <img
+                                    src="Environments/textures.png"
+                                    alt="Train textures"
+                                >
+
+                            </div>
+
+                            <div class="train-description">
+
+                                <p>
+                                    I created this train as a part of my older project,
+                                    to showcase my 3D modelling ability and create
+                                    something unique but as well as relating to daily life.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TRAIN ANIMATION -->
+
+                    <div class="model-section">
+
+                        <h3>TRAIN ANIMATION</h3>
+
+                        <div class="train-animation">
+
+                            <img
+                                src="Environments/Train animation.gif"
+                                alt="Train animation"
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <div class="model-section">
+                        <h3>FINAL TRAIN ENVIRONMENT</h3>
+                        <div class="model-gallery full-render-gallery">
+                            <img src="Environments/Outcome one.png" alt="Final train interior environment render">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>FANTASY ENVIRONMENT</h2>
+                        <p>I created this environment for one of my animations when I first started learning 3D modelling. Although it is not my strongest piece of work, it is something I look back on to reflect on how far I have come and how much my skills have developed as a 3D artist.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>ENVIRONMENT RENDER</h3>
+                    <div class="model-gallery full-render-gallery">
+                        <img src="Environments/Picture6.png" alt="Blue-lit architectural environment render">
+                    </div>
+                </div>
+                </div>
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>CAR MODELLING AND ANIMATION</h2>
+                        <p>A showcase of my car modelling, texturing, rigging and final racing animation.</p>
+                    </div>
+                    <div class="model-section">
+                        <h3>VISUAL REFERENCES</h3>
+                        <div class="model-gallery">
+                            <img src="Environments/car reference1.jpg" alt="Reference for the car body and livery" loading="lazy">
+                            <img src="Environments/car reference2.jpg" alt="Reference artwork for the car texture" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="model-section">
+                        <h3>MODELLING AND RIGGING DEVELOPMENT</h3>
+                        <div class="model-gallery">
+                            <img src="Environments/Car1.png" alt="Car base model" loading="lazy">
+                            <img src="Environments/car2.png" alt="Car side view" loading="lazy">
+                            <img src="Environments/car3.png" alt="Textured car model" loading="lazy">
+                            <img src="Environments/car 4.png" alt="Car rig and constraints" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="model-section">
+                        <h3>CAR TEXTURE</h3>
+                        <div class="model-gallery full-render-gallery">
+                            <img src="Environments/car texture.png" alt="Car texture and UV layout" loading="lazy">
+                        </div>
+                        <p>
+                            I intentionally used a low-resolution texture to achieve a pixelated appearance inspired by the original Persona 3. I wanted to capture the nostalgic visual style of older PlayStation 2 games rather than create a modern, high-resolution texture.
+                        </p>
+                    </div>
+                    <div class="model-section">
+                        <h3>FINAL CAR ANIMATION</h3>
+                        <div class="train-animation">
+                            <video controls playsinline preload="none" poster="Environments/car animation.jpg" aria-label="Car racing animation">
+                                <source src="Environments/car animation.webm" type="video/webm">
+                                <source src="Environments/car animation.mp4" type="video/mp4">
+                                Your browser does not support embedded video playback.
+                            </video>
+                            <p class="video-alternative"><a href="Environments/car animation.mp4" target="_blank" rel="noopener">Open MP4</a> · <a href="Environments/car animation.webm" target="_blank" rel="noopener">Open WebM</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- OBJECT PROJECTS -->
+        <section id="objects-page" class="screen">
+            <div class="section-content">
+                <h1>OBJECTS.</h1>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>3D CAN DESIGN</h2>
+                        <p>I created a futuristic flavoured water can design, combining abstract packaging graphics with 3D modelling, condensation details and coloured lighting to create a product advertisement.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>MODELLING AND WIREFRAME</h3>
+                    <div class="model-gallery">
+                        <img src="Objects/Can designs/Can wireframe.webp" alt="Can advertisement wireframe">
+                        <img src="Objects/Can designs/Can modelling.webp" alt="Can modelling and condensation details">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>CAN TEXTURE DESIGNS</h3>
+                    <p>I developed three colour variations for the packaging, keeping the same abstract graphic style across the blue, purple and red designs.</p>
+                    <div class="model-gallery wireframe-gallery">
+                        <img src="Objects/Can designs/Can texture Blue.webp" alt="Blue can texture sheet">
+                        <img src="Objects/Can designs/Can texture Purple.webp" alt="Purple can texture sheet">
+                        <img src="Objects/Can designs/Can texture Red.webp" alt="Red can texture sheet">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>FINAL RENDER</h3>
+                    <div class="model-gallery full-render-gallery">
+                        <img src="Objects/Can designs/Can final render.webp" alt="Final flavoured water can advertisement render">
+                    </div>
+                </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>FANTASY SHIP MODELLING</h2>
+                        <p>I created this stylised ship for my Imaginary Worlds game concept. I used subdivision surfaces to shape the hull, then developed the masts, sails and ropes to combine traditional sailing ship design with a fantasy setting.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>VISUAL REFERENCE</h3>
+                    <p>I used this reference to guide the shape of the hull, the sails, masts and rope rigging while developing my own fantasy ship design.</p>
+                    <div class="model-gallery full-render-gallery reference-render-gallery">
+                        <img src="Objects/Ship designs/Fluyt reference.webp" alt="Fluyt ship visual reference">
+                    </div>
+                    <p class="reference-credit">Reference: Fluyt (creator credit to be confirmed).</p>
+                </div>
+                    <div class="model-section">
+                    <h3>MODELLING DEVELOPMENT</h3>
+                    <div class="model-gallery">
+                        <img src="Objects/Ship designs/Ship wireframe.webp" alt="Ship wireframe">
+                        <img src="Objects/Ship designs/Ship mast.webp" alt="Ship mast">
+                        <img src="Objects/Ship designs/Ship sails.webp" alt="Ship sails">
+                        <img src="Objects/Ship designs/Ship second mast.webp" alt="Ship second mast">
+                        <img src="Objects/Ship designs/Ship rigging.webp" alt="Ship rigging">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>FINAL SHIP RENDERS</h3>
+                    <div class="model-gallery">
+                        <img src="Objects/Ship designs/Ship final render.webp" alt="Final fantasy ship render">
+                        <img src="Objects/Ship designs/Ship final render 2.webp" alt="Fantasy ship render from another angle">
+                    </div>
+                </div>
+                </div>
+
+                <div class="project-one">
+                    <div class="project-heading">
+                        <h2>YIN-YANG STAFF DESIGN</h2>
+                        <p>I developed the silhouette, colour palette and ornamental details of a staff for my Imaginary Worlds game concept. The blue and silver design reflects the celestial setting and the staff&#x27;s connection to the balance between opposing forces.</p>
+                    </div>
+                    <div class="model-section">
+                    <h3>CONCEPT ART DEVELOPMENT</h3>
+                    <div class="model-gallery staff-concept-gallery">
+                        <img src="Objects/Staff designs/Staff concept 1.webp" alt="Staff concept stage 1">
+                        <img src="Objects/Staff designs/Staff concept 2.webp" alt="Staff concept stage 2">
+                        <img src="Objects/Staff designs/Staff concept 3.webp" alt="Staff concept stage 3">
+                        <img src="Objects/Staff designs/Staff concept 4.webp" alt="Staff concept stage 4">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>3D MODELLING DEVELOPMENT</h3>
+                    <p>I used my concept art as a guide to build the staff in 3D, progressively adding the silhouette, ornamental shapes and materials before developing the complementary second staff.</p>
+                    <div class="model-gallery staff-model-gallery">
+                        <img src="Objects/Staff designs/Staff model 1.webp" alt="Staff modelling stage 1">
+                        <img src="Objects/Staff designs/Staff model 2.webp" alt="Staff modelling stage 2">
+                        <img src="Objects/Staff designs/Staff model 3.webp" alt="Staff modelling stage 3">
+                        <img src="Objects/Staff designs/Staff model 4.webp" alt="Staff modelling stage 4">
+                        <img src="Objects/Staff designs/Staff model 5.webp" alt="Staff modelling stage 5">
+                    </div>
+                </div>
+                    <div class="model-section">
+                    <h3>FINAL STAFF DESIGN</h3>
+                    <div class="model-gallery full-render-gallery staff-final-gallery">
+                        <img src="Objects/Staff designs/Staff final render.webp" alt="Final pair of Yin-Yang staffs">
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <div id="image-lightbox">
+        <button id="close-lightbox">&times;</button>
+        <img id="lightbox-image" src="" alt="Fullscreen image">
+    </div>
+
+    <script src="script.js"></script>
+    <script type="module" src="model-viewer.js"></script>
+
+</body>
+</html>
+
